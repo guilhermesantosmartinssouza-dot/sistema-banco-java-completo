@@ -1,65 +1,223 @@
-# Sistema Banco Java Completo - Versao em Memoria
+# Sistema Banco Java Completo (Versão Sem Banco de Dados)
 
-Projeto Java desktop desenvolvido com Swing para simular um sistema bancario.
+## Descrição
 
-Esta versao foi adaptada para funcionar sem PostgreSQL, sem Docker e sem JDBC. Os dados ficam salvos apenas em memoria durante a execucao do programa.
+O Sistema Banco Java Completo é uma aplicação desktop desenvolvida em Java utilizando os conceitos de Programação Orientada a Objetos (POO) e interface gráfica Swing.
 
-## Tecnologias
+Esta versão foi adaptada para funcionar totalmente em memória, dispensando a utilização de PostgreSQL, JDBC ou Docker. Todos os dados permanecem disponíveis enquanto a aplicação estiver em execução.
 
-- Java 21
-- Maven
-- Swing
-- Programacao Orientada a Objetos
+---
 
-## Login inicial
+# Tecnologias Utilizadas
 
-- Login: `guilherme`
-- Senha: `123456`
-- Perfil: `ADMIN`
+* Java 21
+* Apache NetBeans
+* Maven
+* Swing
+* Programação Orientada a Objetos
 
-## Como executar no NetBeans
+---
+
+# Estrutura do Projeto
+
+```
+src/
+└── banco/
+    ├── app/
+    ├── dao/
+    ├── interfaces/
+    ├── model/
+    ├── service/
+    └── ui/
+```
+
+---
+
+# Funcionalidades
+
+## Autenticação
+
+* Login de usuários
+* Controle de acesso
+
+## Usuários
+
+* Cadastro
+* Alteração
+* Exclusão
+* Listagem
+
+## Clientes
+
+* Cadastro
+* Consulta
+* Alteração
+* Exclusão
+
+## Contas Bancárias
+
+* Conta Corrente
+* Conta Poupança
+
+## Operações
+
+* Depósito
+* Saque
+* Transferência
+* Consulta de saldo
+
+## Extrato
+
+* Histórico das movimentações realizadas durante a execução do sistema.
+
+## Relatórios
+
+* Patrimônio total
+* Quantidade de contas
+* Informações gerais do banco
+
+---
+
+# Arquitetura
+
+O projeto foi desenvolvido utilizando Programação Orientada a Objetos.
+
+Foram utilizados os seguintes conceitos:
+
+* Encapsulamento
+* Herança
+* Polimorfismo
+* Interfaces
+* Classes Abstratas
+* Separação em camadas
+
+---
+
+# Organização dos Pacotes
+
+## banco.app
+
+Contém a classe principal responsável por iniciar o sistema.
+
+## banco.model
+
+Classes que representam as entidades do sistema.
+
+Exemplos:
+
+* Usuario
+* Cliente
+* ContaBancaria
+* ContaCorrente
+* ContaPoupanca
+* Transacao
+
+## banco.dao
+
+Responsável pelo acesso aos dados.
+
+Nesta versão os dados são armazenados em memória utilizando coleções Java.
+
+## banco.service
+
+Implementa as regras de negócio da aplicação.
+
+## banco.interfaces
+
+Interfaces utilizadas pelas classes do sistema.
+
+## banco.ui
+
+Contém todas as telas desenvolvidas em Swing.
+
+---
+
+# Como Executar
+
+## Requisitos
+
+* Java 21 instalado
+* Apache NetBeans
+* Maven
+
+## Passos
 
 1. Abra o Apache NetBeans.
-2. Clique em **File > Open Project**.
-3. Selecione a pasta do projeto.
-4. Aguarde o Maven carregar.
-5. Execute a classe `banco.app.SistemaBanco`.
 
-## Observacao importante
+2. Selecione:
 
-Como esta versao usa memoria, os dados cadastrados sao perdidos quando o sistema e fechado.
+```
+File
+Open Project
+```
 
-## Pacotes
+3. Escolha a pasta do projeto.
 
-- `banco.app`: classe principal do sistema.
-- `banco.model`: entidades como Usuario, Cliente, ContaCorrente, ContaPoupanca e Transacao.
-- `banco.dao`: camada de acesso aos dados em memoria.
-- `banco.service`: regras de negocio do sistema.
-- `banco.interfaces`: contratos do sistema.
-- `banco.ui`: telas Swing.
-- `banco.util`: utilitarios de validacao, senha, moeda e tema.
+4. Aguarde o Maven carregar as dependências.
 
-## Funcionalidades
+5. Clique em:
 
-- Login de usuario.
-- Cadastro e gerenciamento de usuarios.
-- Cadastro de clientes.
-- Cadastro de conta corrente.
-- Cadastro de conta poupanca.
-- Deposito.
-- Saque.
-- Transferencia.
-- Extrato.
-- Relatorio geral.
-- Validacoes de campos, CPF, login unico, conta unica e valores monetarios.
+```
+Clean and Build
+```
 
-## Hierarquia principal
+6. Execute:
 
-- `ContaBancaria` e uma classe abstrata.
-- `ContaCorrente` herda de `ContaBancaria`.
-- `ContaPoupanca` herda de `ContaBancaria`.
-- `ContaBancaria` implementa a interface `Operavel`.
+```
+Run Project
+```
 
-## Aluno
+---
 
-Guilherme Santos
+# Login Inicial
+
+Login:
+
+```
+guilherme
+```
+
+Senha:
+
+```
+123456
+```
+
+---
+
+# Persistência
+
+Esta versão não utiliza banco de dados.
+
+Todos os registros são mantidos em memória utilizando estruturas como `ArrayList` e `HashMap`.
+
+Ao encerrar a aplicação, os dados cadastrados são descartados.
+
+---
+
+# Principais Conceitos Aplicados
+
+* Programação Orientada a Objetos
+* Classes Abstratas
+* Interfaces
+* Encapsulamento
+* Herança
+* Polimorfismo
+* Coleções Java
+* Organização em Camadas
+* Interface Gráfica Swing
+
+---
+
+# Desenvolvedor
+
+**Guilherme Santos**
+
+Curso: Informática
+
+Instituição: CEFET-MG
+
+Disciplina: Programação Orientada a Objetos
+
+Professor: Rodrigo de Lima Cunha
+
