@@ -1,0 +1,9 @@
+db.url=jdbc:postgresql://localhost:5432/sistema_banco
+db.usuario=postgres
+db.senha=senha
+
+# Usuario inicial criado automaticamente quando nao existir ADMIN.
+# Ajuste para o nome do aluno e a matricula antes da primeira execucao.
+admin.login=aluno
+admin.senha=matricula
+admin.nome=Nome do Aluno
